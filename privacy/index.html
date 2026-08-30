@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Privacy policy for the License Receipt Chrome extension.">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+    <link rel="canonical" href="https://kubaopoczka.github.io/license-receipt-site/privacy/">
+    <link rel="icon" type="image/png" href="../assets/icon-128.png">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../text-page.css">
+    <title>Privacy policy | License Receipt</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="../" aria-label="License Receipt home">
+        <img src="../assets/icon-128.png" width="40" height="40" alt="">
+        <span>License Receipt</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a aria-current="page" href="./">Privacy</a>
+        <a href="../support/">Support</a>
+      </nav>
+    </header>
+
+    <main id="main" class="text-page">
+      <header class="text-hero">
+        <p class="eyebrow">Effective 30 August 2026</p>
+        <h1>Privacy policy</h1>
+        <p>License Receipt creates local, reviewable asset-acquisition records from a page the user chooses.</p>
+      </header>
+
+      <article>
+        <section>
+          <h2>Information the extension handles</h2>
+          <p>License Receipt handles the following information only to create and manage a receipt:</p>
+          <ul>
+            <li>the current page title, website hostname, and an HTTP(S) source address containing the origin and path;</li>
+            <li>text the user selected on the current page;</li>
+            <li>receipt details the user enters, including project, asset label, asset type, acquisition date, and intended use;</li>
+            <li>source provenance and timestamps created by the extension;</li>
+            <li>optional evidence-file name, MIME type, byte size, and a locally computed SHA-256 fingerprint.</li>
+          </ul>
+          <p>The extension does not retain URL credentials, query strings, or fragments. Selected text is limited to 6,000 characters. It does not retain evidence-file contents or filesystem paths.</p>
+          <p>Users should record only information they are authorized to keep. Do not store credentials, authentication tokens, payment information, health information, government identifiers, or confidential client material.</p>
+        </section>
+
+        <section>
+          <h2>How information is used</h2>
+          <p>Information is used only to populate, save, edit, group, review, delete, and explicitly export the user's acquisition receipts. It is not used for advertising, profiling, creditworthiness, lending, analytics, or another purpose.</p>
+          <p>The extension accesses the active page only after the user invokes its toolbar action. Page access is temporary. It does not monitor browsing in the background or read browsing history.</p>
+        </section>
+
+        <section>
+          <h2>Storage and transfer</h2>
+          <p>Confirmed receipts are stored in the current Chrome profile. An unfinished form may be stored temporarily for the current browser session. This local storage is not encrypted by License Receipt.</p>
+          <p>License Receipt does not transmit receipt information, page information, file metadata, or fingerprints to the developer or a third party. It does not sell or share user data. Explicit JSON or CSV export is the only product-directed egress. After export, the downloaded file is controlled by the user.</p>
+        </section>
+
+        <section>
+          <h2>Retention and deletion</h2>
+          <p>Receipts remain in the local Chrome profile until the user deletes them or uninstalls the extension. The register provides exact receipt deletion with an Undo option. An unfinished session draft is cleared after a confirmed save and otherwise expires with the browser session.</p>
+          <p>Uninstalling the extension removes its remaining Chrome-managed local and session storage. Exported files must be deleted by the user from their own device when no longer needed.</p>
+        </section>
+
+        <section>
+          <h2>Permissions</h2>
+          <dl>
+            <div><dt>Temporary page access</dt><dd>Reads the page on which the user invokes the toolbar action.</dd></div>
+            <div><dt>Script access</dt><dd>Performs the single user-invoked read of title, safe source address, hostname, and selected text.</dd></div>
+            <div><dt>Local storage</dt><dd>Keeps confirmed receipts and preserves an unfinished form during the browser session.</dd></div>
+          </dl>
+          <p>License Receipt requests no permanent website access and uses no persistent content script.</p>
+        </section>
+
+        <section>
+          <h2>Security and product limits</h2>
+          <p>Anyone who controls the user's device or Chrome profile may be able to access locally stored receipts. License Receipt is a recordkeeping tool. A saved receipt is not proof of a licence, does not verify current terms, and is not legal advice.</p>
+        </section>
+
+        <section>
+          <h2>Chrome Web Store Limited Use</h2>
+          <p>License Receipt's use and transfer of information received from Chrome APIs complies with the Chrome Web Store User Data Policy, including its Limited Use requirements.</p>
+        </section>
+
+        <section>
+          <h2>Changes to this policy</h2>
+          <p>If data handling changes, this policy and Store disclosures will be updated before the changed version is distributed. Network transfer, accounts, telemetry, additional permissions, or third-party sharing require a new review.</p>
+        </section>
+
+        <section>
+          <h2>Contact</h2>
+          <p>Privacy questions can be sent to <a href="mailto:kuba.opoczka@gmail.com">kuba.opoczka@gmail.com</a>.</p>
+        </section>
+      </article>
+    </main>
+
+    <footer>
+      <p>License Receipt by Kuba Opoczka</p>
+      <div>
+        <a href="../">Home</a>
+        <a href="../support/">Support</a>
+      </div>
+    </footer>
+  </body>
+</html>
